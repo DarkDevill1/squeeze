@@ -1,0 +1,12 @@
+{
+  "name": "squeeze",
+  "version": "1.0.0",
+  "description": "Shrink images to a size budget in the browser: batch, target kilobytes, strip metadata, download as a zip. No upload, no dependencies.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "node scripts/verify-ui.mjs"
+  },
+  "keywords": ["image", "compression", "jpeg", "webp", "resize", "batch", "zip", "browser", "offline", "no-dependencies"],
+  "engines": { "node": ">=18" }
+}
